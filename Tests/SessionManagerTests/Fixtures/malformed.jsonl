@@ -1,0 +1,3 @@
+not json
+{"type":"user","timestamp":"2026-04-27T04:58:26.000Z","message":{"role":"user","content":"hello"}}
+{broken
